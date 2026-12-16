@@ -51,7 +51,7 @@
 ### Run from source
 
 ```bash
-git clone https://github.com/Prince000101/ghost-engineer.git
+git clone https://github.com/princewithwifi/ghost-engineer.git
 cd ghost-engineer
 pip install customtkinter
 python3 main.py          # Linux/macOS
@@ -66,7 +66,7 @@ python3 main.py          # Linux/macOS
 
 ```bash
 # 1. Clone
-git clone https://github.com/Prince000101/ghost-engineer.git
+git clone https://github.com/princewithwifi/ghost-engineer.git
 cd ghost-engineer
 
 # 2. Build standalone executable
@@ -125,7 +125,7 @@ EOF
 
 ```cmd
 :: 1. Clone the repo (or download ZIP from GitHub)
-git clone https://github.com/Prince000101/ghost-engineer.git
+git clone https://github.com/princewithwifi/ghost-engineer.git
 cd ghost-engineer
 
 :: 2. Double-click setup_windows.bat — it does everything:
@@ -152,7 +152,7 @@ cd ghost-engineer
 
 ```bash
 # Clone & build
-git clone https://github.com/Prince000101/ghost-engineer.git
+git clone https://github.com/princewithwifi/ghost-engineer.git
 cd ghost-engineer
 ./build.sh
 
